@@ -2,10 +2,18 @@
 
 **A Pure-NumPy Framework for Optimisation, Learning, and Decision-Making**
 
-[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)]()
-[![NumPy](https://img.shields.io/badge/NumPy-1.21+-orange.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![CI](https://github.com/WilliamMajanja/Partial-Realpart-Analysis-/workflows/CI/badge.svg)](https://github.com/WilliamMajanja/Partial-Realpart-Analysis-/actions)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://python.org)
+[![NumPy](https://img.shields.io/badge/NumPy-1.21%2B-orange?logo=numpy&logoColor=white)](https://numpy.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.38-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docker.com)
+[![R](https://img.shields.io/badge/R-Integration-276DC3?logo=r&logoColor=white)](https://r-project.org)
+[![Tests](https://img.shields.io/badge/Tests-pytest-green?logo=pytest&logoColor=white)]()
+[![Visualization](https://img.shields.io/badge/Visualization-10%2B_libs-purple?logo=plotly&logoColor=white)]()
+[![CI](https://github.com/WilliamMajanja/CI-Lib/workflows/CI/badge.svg)](https://github.com/WilliamMajanja/CI-Lib/actions)
+[![Stars](https://img.shields.io/github/stars/WilliamMajanja/CI-Lib?style=social)](https://github.com/WilliamMajanja/CI-Lib/stargazers)
+[![Forks](https://img.shields.io/github/forks/WilliamMajanja/CI-Lib?style=social)](https://github.com/WilliamMajanja/CI-Lib/fork)
 
 CI-Lib is a pure-NumPy computational intelligence library spanning seven
 core domains: neural networks, evolutionary algorithms, swarm intelligence,
