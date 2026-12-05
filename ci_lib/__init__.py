@@ -31,7 +31,11 @@ from ci_lib.swarm import ParticleSwarmOptimizer, AntColonyOptimizer
 from ci_lib.fuzzy import FuzzyVariable, FuzzySet, FuzzyRule, FuzzyInferenceSystem
 from ci_lib.clustering import KMeans, DBSCAN
 from ci_lib.optimization import SimulatedAnnealing, GradientDescent
-from ci_lib.viz import VisualizationSuite, PythonVisualizationEngine
+try:
+    from ci_lib.viz import VisualizationSuite, PythonVisualizationEngine
+except Exception:
+    VisualizationSuite = None
+    PythonVisualizationEngine = None
 
 __all__ = [
     "FeedForwardNetwork",
