@@ -399,6 +399,16 @@ Key thesis materials:
 - `thesis/references.bib` — 25+ academic references
 - `thesis/figures/` — Generated experiment figures
 
+
+## Quantum Threat & Post-Quantum Crypto
+
+CI-Lib ships a `ci_lib.crypto` module that makes fun of yesterday's crypto:
+
+> RSA: Shor's algorithm factors n in polynomial time. Your 2048-bit key is a suggestion, not a wall.
+> ECC: Shor solves ECDLP in polynomial time too. Cute curve, zero quantum resistance.
+
+Run `python -c "from ci_lib.crypto import quantum_threat_scoreboard; print(quantum_threat_scoreboard())"` to see the scoreboard.
+
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
