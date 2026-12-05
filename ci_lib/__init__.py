@@ -25,17 +25,20 @@ from __future__ import annotations
 
 __version__ = "1.0.0"
 
+from ci_lib.clustering import DBSCAN, KMeans
+from ci_lib.evolutionary import DifferentialEvolution, GeneticAlgorithm
+from ci_lib.fuzzy import FuzzyInferenceSystem, FuzzyRule, FuzzySet, FuzzyVariable
 from ci_lib.neural import FeedForwardNetwork
-from ci_lib.evolutionary import GeneticAlgorithm, DifferentialEvolution
-from ci_lib.swarm import ParticleSwarmOptimizer, AntColonyOptimizer
-from ci_lib.fuzzy import FuzzyVariable, FuzzySet, FuzzyRule, FuzzyInferenceSystem
-from ci_lib.clustering import KMeans, DBSCAN
-from ci_lib.optimization import SimulatedAnnealing, GradientDescent
+from ci_lib.optimization import GradientDescent, SimulatedAnnealing
+from ci_lib.swarm import AntColonyOptimizer, ParticleSwarmOptimizer
+
 try:
-    from ci_lib.viz import VisualizationSuite, PythonVisualizationEngine
+    from ci_lib.viz import PythonVisualizationEngine, VisualizationSuite
 except Exception:
     VisualizationSuite = None
     PythonVisualizationEngine = None
+
+# crypto and security are available via ci_lib.crypto / ci_lib.security
 
 __all__ = [
     "FeedForwardNetwork",

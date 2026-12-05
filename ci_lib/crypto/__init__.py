@@ -9,7 +9,8 @@ from .future import FUTURE_MECHANISMS, future_registry, manifesto
 from .metrics import compare_ecc_pqc, security_level
 from .post_quantum import DilithiumSig, KyberKEM
 from .quantum_threat import Grover, Shor, grover_search, shor_factor
-from .roast import quantum_threat_scoreboard, roast_ecc, roast_rsa
+from .roast import (quantum_threat_scoreboard, roast_ecc, roast_rsa,
+                    roast_docker, roast_palantir, roast_scoreboard)
 
 __all__ = [
     "Shor", "Grover", "shor_factor", "grover_search",
