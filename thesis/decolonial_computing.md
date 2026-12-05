@@ -297,6 +297,19 @@ Success is defined by the communities themselves, not by external researchers or
 
 ---
 
+## 9.5 Models Built with CI-Lib (Python + R)
+
+CI-Lib powers end-to-end models combining Python's numerical stack with R's statistical visualization:
+
+- **Neural networks** (`FeedForwardNetwork`) for function approximation, visualized with matplotlib and R's ggplot2 via `r_bridge`.
+- **Genetic algorithms** (`GeneticAlgorithm`) for optimization, with convergence analysis in R (tidyverse, forecast).
+- **Fuzzy inference** (`FuzzyInferenceSystem`) for decision support, with R contour plots.
+- **Clustering** (KMeans, DBSCAN) for pattern discovery, visualized with R's factoextra.
+- **Post-quantum crypto** (Kyber, Dilithium, Shor, Grover) with Python lattice ops and R key-size comparisons.
+- **Swarm intelligence** (PSO, ACO) with animated convergence via gganimate.
+
+This demonstrates the true power of combining Python's computational engine with R's statistical and visualization ecosystem through CI-Lib's `r_bridge`.
+
 ## 10. Conclusion
 
 Computing is not inherently colonial, but it has been shaped by colonial power structures that persist in data extraction, algorithmic governance, infrastructure concentration, and epistemic erasure. Anti-colonial computing requires:
